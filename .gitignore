@@ -677,3 +677,9 @@ FodyWeavers.xsd
 # Additional files built by Visual Studio
 
 # End of https://www.toptal.com/developers/gitignore/api/visualstudio,python,django,react
+venv/
+node_modules/
+__pycache__/
+db.sqlite3
+.env
+
